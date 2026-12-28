@@ -21,7 +21,6 @@ spring:
       timeout: 60000ms
 
   cache:
-    type: redis
     cache-names:
       - products
     redis:
