@@ -1,0 +1,33 @@
+
+
+spring:
+  application:
+    name: redis-cache
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ecom
+    username: postgres
+    password: Prakashr@0234
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      timeout: 60000ms
+
+  cache:
+    type: redis
+    cache-names:
+      - products
+    redis:
+      time-to-live: 10m
+      cache-null-values: false
+
+server:
+  port: 8081
+
